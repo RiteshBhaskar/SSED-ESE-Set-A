@@ -3,6 +3,7 @@
 - **Student Name:** Ritesh Bhaskar
 - **University Roll Number:** `202401100300202`
 - **Forked Repository:** https://github.com/RiteshBhaskar/SSED-ESE-Set-A
+- **Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-A/pull/64
 - **Upstream Repository:** https://github.com/atindeRR/SSED-ESE-Set-A
 
 ---
@@ -206,3 +207,4 @@ Exported to [`grafana/alert-rule-5xx.json`](grafana/alert-rule-5xx.json):
 | `10-grafana-alert-rules-firing.png` | Grafana Alert Rules list showing `High HTTP 5xx Error Rate (>5%)` in `Firing` state |
 | `11-grafana-alert-detail.png` | Grafana Alert Rule details showing expressions `A`, `B`, `C` and active firing series |
 | `12-grafana-datasource.png` | Grafana Prometheus datasource configuration (`http://prometheus.monitoring.svc.cluster.local:9090`) |
+| `13-github-pull-request.png` | GitHub Pull Request (`https://github.com/atindeRR/SSED-ESE-Set-A/pull/64`) |
